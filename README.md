@@ -1,23 +1,27 @@
-# SuperWorker — публичная загрузка
+# SuperWorker — установка на Windows x64
 
-Здесь публикуются **готовые установщики SuperWorker для Windows x64**. Исходники разработки и операторский Publisher находятся в отдельных приватных репозиториях.
+Публичный установщик SuperWorker. Здесь размещён только загрузчик; готовая программа распространяется через [GitHub Releases](https://github.com/Bazovyy/SuperWorker-Release/releases/latest).
 
-### Установка одной командой (PowerShell)
+## Быстрая установка
+
+Запусти в PowerShell:
 
 ```powershell
 irm https://raw.githubusercontent.com/Bazovyy/SuperWorker-Release/main/install.ps1 | iex
 ```
 
-Команда получает скрипт из этого репозитория. Скрипт скачивает **последний** `SuperWorker-Setup.exe` из GitHub Releases, сверяет SHA-256 со спутным файлом `.sha256` и открывает установщик через стандартный UAC. До запуска можно [прочитать установочный скрипт](install.ps1).
+Загрузчик получает последнюю версию `SuperWorker-Setup.exe` и отдельный файл `SuperWorker-Setup.exe.sha256`, проверяет SHA-256 скачанного файла **перед запуском** и запрашивает стандартное подтверждение Windows (UAC).
 
-### Прямая загрузка
+Можно скачать напрямую: [SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe) · [SHA-256](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe.sha256).
 
-[SuperWorker-Setup.exe — последняя версия](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe)
+## Подтверждение новой установки
 
-[SuperWorker-Setup.exe.sha256 — контрольная сумма](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe.sha256)
+Если необходимые приватные настройки ещё не присутствуют на компьютере, установщик отправляет запрос владельцу через существующего операторского Telegram-бота. Владелец подтверждает или отклоняет заявку; **устанавливающему пользователю Telegram не нужен**. Без подтверждения установка не начинается. После разрешения установщик однократно получает данные для доступа к защищённым релеям и через них извлекает конфигурацию Telegram, VPN и резервного SOCKS5, если она доступна в приватном хранилище.
 
-Контрольную сумму загруженного EXE можно проверить командой `Get-FileHash .\SuperWorker-Setup.exe -Algorithm SHA256`.
+Операторские токены, ключ приватного хранилища, Publisher и Private Pool **не включены** в публичный EXE или репозиторий. Publisher и Private Pool остаются инструментами владельца.
 
-**Состав:** пользовательский SuperWorker, операторский Telegram-бот для управления установкой и бот уведомлений; Publisher и Private Pool в публичный установщик **не включены**.
+## Проверки и ограничения
 
-**Примечание:** текущий выпуск проходил проверку целостности встроенных компонентов, сборочные и подготовительные тесты; полный цикл установки и удаления на отдельной чистой Windows остаётся для независимой приёмки. Установка меняет рабочие службы SuperWorker на компьютере пользователя; перед обновлением рекомендуется сохранить конфигурацию.
+Для актуального выпуска проверены отправка Telegram-карточки, подтверждение владельцем, одноразовая выдача разрешения Cloudflare, получение конфигурации, проверка релеев, SHA-256 и изолированная распаковка пакета RunHub. Полноценная установка на чистой Windows отдельно **не проверялась**.
+
+Последний выпуск обновляет установщик и сохраняет встроенный пакет RunHub `runhub-v0.3.1-network-helper-20261128-r3`. [Предыдущий выпуск](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-network-helper-20261128-r3) доступен для отката.
