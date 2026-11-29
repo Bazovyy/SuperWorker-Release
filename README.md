@@ -14,7 +14,7 @@ irm https://raw.githubusercontent.com/Bazovyy/SuperWorker-Release/main/install.p
 
 ## Текущий выпуск — 29 ноября 2026 года
 
-**`runhub-v0.3.1-dc-bootstrap-0cd77ae`**.
+**[Исправленный установщик SuperWorker](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-setup-rootfix-1df061d)**. Сборка RunHub: `runhub-v0.3.1-dc-bootstrap-0cd77ae`. Исправлена ошибка установки в каталог непосредственно на другом диске (PowerShell 5.1, родительский путь — корень диска).
 
 - На новом ПК установщик получает зашифрованный набор настроек только после согласования владельца через операторского бота.
 - Помимо сети, резервного SOCKS5 и токенов ботов, установщик использует добавленный в Publisher DC-аккаунт для первой авторизации Remote MCP.
