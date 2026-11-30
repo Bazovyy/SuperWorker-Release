@@ -12,7 +12,17 @@ irm https://raw.githubusercontent.com/Bazovyy/SuperWorker-Release/main/install.p
 
 Скрипт скачивает [последний установщик](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe) и [контрольную сумму SHA-256](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe.sha256), проверяет файл и запускает его со стандартным запросом Windows UAC.
 
-## Текущий выпуск — 29 ноября 2026 года
+## Текущий выпуск — 1 декабря 2026 года
+
+**[Скачать актуальный SuperWorker](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-telegram-recovery-ui-654adacb)** для Windows x64. Скачивание через SuperWorker-Setup.exe или команду выше автоматически получает последний опубликованный выпуск.
+
+В этом выпуске исправлена связь с операторским и клиентским Telegram-ботами, обработка отвязки устройства и временных ошибок Telegram. Улучшено переключение Remote MCP между внешним VPN и встроенным Mihomo.
+
+**Графический установщик стал понятнее:** постоянно видимый журнал без технических хешей, понятные сообщения о ходе работы и ошибки, отдельные действия «Установить», «Обновить» и «Восстановить». Контроль целостности и подпись сохранены.
+
+Встроенная версия RunHub: runhub-v0.3.1-telegram-recovery-add4e36e-20261201-0141 (исходники add4e36e). Обновлённый интерфейс установщика: 654adacb. Для уже установленного SuperWorker обновление устанавливается без удаления пользовательских настроек.
+
+## Предыдущий выпуск — 29 ноября 2026 года
 
 **[Актуальный выпуск SuperWorker](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-vpn-failover-d7b9430)**. RunHub: `runhub-v0.3.1-vpn-failover-d7b9430` (исходный коммит `d7b9430`). Исправлены проверка обнаруженного VPN, переключение на подписку/SOCKS5 при недоступности MCP, а также повторная автоматическая авторизация Desktop Commander после сетевого сбоя.
 
