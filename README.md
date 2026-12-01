@@ -12,7 +12,15 @@ irm https://raw.githubusercontent.com/Bazovyy/SuperWorker-Release/main/install.p
 
 Скрипт скачивает [последний установщик](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe) и [контрольную сумму SHA-256](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe.sha256), проверяет файл и запускает его со стандартным запросом Windows UAC.
 
-## Текущий выпуск — 1 декабря 2026 года
+## Последний выпуск — 1 декабря 2026 года
+
+**[SuperWorker v0.3.1 — исправления Live Viewer](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-context-recovery-54940df5-20261201-0300)** для Windows x64. Установщик SuperWorker-Setup.exe доступен в разделе Releases.
+
+Исправлено зависание сообщения «Восстанавливаю соединение» после тайм-аута рана при уже восстановленной связи. Возвращены плавные переходы карточек Telegram при привязке устройства и изменении состояния уведомлений. Проверено 242 теста Live Viewer; установщик прошёл проверку целостности.
+
+Исходный коммит: 54940df5. Приватные Publisher и Private Pool в публичный установщик не включены.
+
+## Предыдущий выпуск — 1 декабря 2026 года
 
 **[Скачать актуальный SuperWorker](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-telegram-recovery-ui-654adacb)** для Windows x64. Скачивание через SuperWorker-Setup.exe или команду выше автоматически получает последний опубликованный выпуск.
 
