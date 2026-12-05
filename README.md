@@ -12,7 +12,20 @@ irm https://raw.githubusercontent.com/Bazovyy/SuperWorker-Release/main/install.p
 
 Скрипт скачивает [последний установщик](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe) и [контрольную сумму SHA-256](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe.sha256), проверяет файл и запускает его со стандартным запросом Windows UAC.
 
-## Текущая версия — 2 декабря 2026 года
+## Текущая версия — 5 декабря 2026 года
+
+**[SuperWorker v0.3.1 — восстановление UI Automation](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-uia-watchdog-6882ef8d-20261205)** для Windows x64.
+
+Исходный коммит SuperWorker: `6882ef8d7184752f7a1e2b336d17d8e7b746bcb4`.
+
+- ControlSession отслеживает длительность операций UI Automation, очередь и прогресс обхода элементов.
+- Долгое чтение интерфейса отделено от потери соединения; тайм-аут одного запроса не сбрасывает остальные запросы.
+- При длительной неотзывчивости STA выполняется проверка через сам STA, затем предусмотрено локальное восстановление ControlSession. Изменяющие состояние действия не прерываются и автоматически не повторяются.
+- Используется существующий надзорный механизм, без нового сервиса.
+
+Проверены 106 тестов ControlSession (1 пропущен), 208 тестов RunHub, сборка TypeScript и профильные проверки Node.js. Архив снабжён подписанным манифестом и SHA-256; установщик проверен в режиме `--verify`. Реальное бесконечное зависание системного вызова в рабочей установке не воспроизводилось.
+
+## Предыдущая версия — 2 декабря 2026 года
 
 **[SuperWorker v0.3.1 — Telegram и Live Viewer](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-telegram-pacing-fc057f7d-20261202)** для Windows x64.
 
