@@ -12,6 +12,15 @@ irm https://raw.githubusercontent.com/Bazovyy/SuperWorker-Release/main/install.p
 
 Скрипт скачивает [последний установщик](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe) и [контрольную сумму SHA-256](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe.sha256), проверяет файл и запускает его со стандартным запросом Windows UAC.
 
+## Выпуск — 5 декабря 2026 года
+
+**[SuperWorker v0.3.1 — доступ модельного браузера к локальным устройствам](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-lan-access-2d6e06ff-20261205)** для Windows x64.
+
+Исходный коммит SuperWorker: `2d6e06ffdc110def2b2406df101ff841cdcef4c7`.
+
+Модельный браузер теперь может открывать локальные адреса по прямому маршруту (DIRECT) после явного запроса пользователя. Для команды `dc-model navigate` предусмотрен параметр `allowLocalNetwork:true`. Разрешение действует только для выбранного числового IP-адреса или `localhost` в текущей сессии браузера; прочие локальные адреса по-прежнему защищены. Поддерживаются частные IPv4-сети, IPv6 ULA и loopback. При следующей явной навигации на публичный сайт восстанавливается обычный маршрут.
+
+Подписанный архив, установщик и контрольные суммы SHA-256 проверены. Исполняемый файл установщика проходит `--verify`.
 ## Текущая версия — 5 декабря 2026 года
 
 **[SuperWorker v0.3.1 — восстановление UI Automation](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-uia-watchdog-6882ef8d-20261205)** для Windows x64.
