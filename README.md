@@ -1,5 +1,19 @@
 # SuperWorker — установка на Windows x64
 
+## Текущий релиз — 6 декабря 2026 года
+
+**[SuperWorker v0.3.1 — восстановлена штатная анимация сворачивания окна Live Viewer](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/
+runhub-v0.3.1-live-animation-c8c2a382-20261206
+)** для Windows x64.
+
+Исходный коммит: c8c2a3821d2db9151f7ca8481144a5c374cd3e9c.
+
+- Live Viewer: восстановлена штатная анимация сворачивания и восстановления окна Windows при сохранении собственной панели заголовка и отключённых Aero-кнопок
+- Telegram и маршрутизация Telegram не менялись
+
+Проверки релиза: 272/272 теста Live Viewer; 494 зависимости по 164 модулям RunHub; подпись манифеста; встроенная проверка SuperWorker-Setup.exe --verify
+
+
 Публичный установщик SuperWorker. В этом репозитории нет приватного Publisher, Private Pool, ключей или паролей.
 
 ## Установка
