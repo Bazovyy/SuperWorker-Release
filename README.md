@@ -2,6 +2,22 @@
 
 ## Текущий релиз — 11 декабря 2026 года
 
+**[SuperWorker v0.3.1 — NOTE, DIL и оформление бейджей Live Viewer](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-note-dil-badges-ee310689-20261211)** для Windows x64.
+
+Сборка подготовлена на основе коммита ee31068961aaf506f3c5a0265332ad23709908a5 с отпечатком исходного дерева SHA-256 0d67815fb9cf4dc3992ae3a464cd8118a10e7798bb20fd763ef5a2cd5cb1f696. Итоговые изменения зафиксированы в приватном репозитории: [коммит a6f5cfb3](https://github.com/Bazovyy/SuperWorker/commit/a6f5cfb39282fae97179e6c6327db334d9a1b3ba).
+
+- NOTE: индикатор непрочитанных сообщений получил корректную ширину и центрирование в отдельном поле.
+- DIL: ссылки Link внутри элементов Markdown-списков остаются кликабельными; для query-only AsyncImage показывается понятная заглушка поиска.
+- Бейджи: отдельные тёмные палитры для статусов, контраст текста не ниже WCAG AA; семантические цвета текста и подсветки не смешиваются с цветами бейджей.
+- Текст бейджей оптически центрирован; ширина Live Viewer по умолчанию согласована с раскрытым окном — 1249 DIP.
+- Проверки: ChatGPTLive.Tests 296/296; git diff --check и встроенная проверка SuperWorker-Setup.exe --verify — PASS.
+- Подписанный архив: SHA-256 4ef38a9deb81332a71f994ed5ad262152936c2ed4576de3cf64c332c3827f10e.
+- Установщик SuperWorker-Setup.exe: SHA-256 290cbf9268bcd132ac9ee630cfd7fd5629b8675b4356afafeb8940e0139a36ad.
+
+**[Скачать SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe)** · [SHA-256](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe.sha256).
+
+## Предыдущий релиз — 11 декабря 2026 года
+
 **[SuperWorker v0.3.1 — NOTE, Telegram и восстановление сетевых маршрутов](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-live-note-telegram-79027e65-20261211)** для Windows x64.
 
 Сборка подготовлена на основе исходного коммита 79027e65c57d03eb6e261938a3716ebaf9ea5af1 с отпечатком исходного дерева SHA-256 afb860a175544b902f6778305949b329823cbe13f2f2bcf9c0c51f8c22021308. Итоговое дерево исходников опубликовано в приватном репозитории: [коммит ee310689](https://github.com/Bazovyy/SuperWorker/commit/ee31068961aaf506f3c5a0265332ad23709908a5).
@@ -17,6 +33,7 @@
 **[Скачать SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe)** · [SHA-256](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe.sha256).
 
 Примечание: естественное отключение внешнего VPN в рабочей сети не имитировалось; восстановление маршрутов проверено автоматическими тестами.
+
 
 ## Предыдущий релиз — 9 декабря 2026 года
 
