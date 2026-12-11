@@ -1,10 +1,39 @@
 # SuperWorker — установка на Windows x64
 
-## Текущий релиз — 6 декабря 2026 года
+## Текущий релиз — 11 декабря 2026 года
 
-**[SuperWorker v0.3.1 — восстановлена штатная анимация сворачивания окна Live Viewer](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/
-runhub-v0.3.1-live-animation-c8c2a382-20261206
-)** для Windows x64.
+**[SuperWorker v0.3.1 — NOTE, Telegram и восстановление сетевых маршрутов](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-live-note-telegram-79027e65-20261211)** для Windows x64.
+
+Сборка подготовлена на основе исходного коммита 79027e65c57d03eb6e261938a3716ebaf9ea5af1 с отпечатком исходного дерева SHA-256 afb860a175544b902f6778305949b329823cbe13f2f2bcf9c0c51f8c22021308. Итоговое дерево исходников опубликовано в приватном репозитории: [коммит ee310689](https://github.com/Bazovyy/SuperWorker/commit/ee31068961aaf506f3c5a0265332ad23709908a5).
+
+- Live Viewer NOTE: разбор и отображение DIL-компонентов Entity, AsyncImage и Link, включая вложенные ссылки и Markdown.
+- Безопасная загрузка изображений: только публичные адреса, повторная проверка DNS и перенаправлений, ограничение размера ответа 5 МиБ.
+- Telegram: более надёжная доставка длинных карточек согласования, защита от повторной отправки неоднозначных частей, отключение действий при неполной доставке и обработка 429 retry_after.
+- Сеть: улучшены проверки здоровья маршрутов Telegram и восстановление управляемого Mihomo; проверка Remote MCP учитывает ответы HTTP-приложения.
+- Проверки: ChatGPTLive 285/285; NetworkTransport 146/146; RunHubLauncher 133/133; Node.js 453 PASS, 0 FAIL, 9 SKIP; безопасная загрузка изображений 6/6; TypeScript build и проверка установщика PASS.
+- Подписанный архив: SHA-256 85b59d6230e930d4b9990d3b9f9e84468e9a928d32908d419faf8fe34d90a57c.
+- Установщик SuperWorker-Setup.exe: SHA-256 89b2728cec878df1cadce30f1b0ba1eec04f09e0e40ccd276a6b53e23ba80c7b.
+
+**[Скачать SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe)** · [SHA-256](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe.sha256).
+
+Примечание: естественное отключение внешнего VPN в рабочей сети не имитировалось; восстановление маршрутов проверено автоматическими тестами.
+
+## Предыдущий релиз — 9 декабря 2026 года
+
+**[SuperWorker v0.3.1 — управление играми и окна Model Browser](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-game-input-webview2-79027e65-20261209)** для Windows x64.
+
+Исходный коммит SuperWorker: 79027e65c57d03eb6e261938a3716ebaf9ea5af1.
+
+- dc-gui и ControlSession передают клавиатурные нажатия и клики с управляемой длительностью holdMs, чтобы приложения, опрашивающие состояние ввода по кадрам, успевали их получить.
+- Клавиши key_press и hotkey отправляются через Windows SendInput со скан-кодами, включая расширенные клавиши.
+- Model Browser перехватывает NewWindowRequested: обычный HTTP(S)-адрес открывается в существующей защищённой поверхности, а не во всплывающем окне Microsoft Edge WebView2.
+- Проверки: RunHubControlSession.Tests 111 PASS, ModelBrowser.Tests 218 PASS, 13 новых профильных тестов, npm ci, TypeScript build, schema-check и security boundary PASS.
+
+Ограничение: SendInput не является аппаратным HID; игры, принимающие только Raw Input от настоящего устройства или блокирующие синтетический ввод, могут его игнорировать. Реальный запуск игры для приёмки не проводился.
+
+## Предыдущий релиз — 6 декабря 2026 года
+
+**[SuperWorker v0.3.1 — восстановлена штатная анимация сворачивания окна Live Viewer](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-live-animation-c8c2a382-20261206)** для Windows x64.
 
 Исходный коммит: c8c2a3821d2db9151f7ca8481144a5c374cd3e9c.
 
