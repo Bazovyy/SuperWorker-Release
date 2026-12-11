@@ -2,6 +2,19 @@
 
 ## Текущий релиз — 11 декабря 2026 года
 
+**[SuperWorker v0.3.1 — исправление правой кромки индикатора NOTE](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-note-unread-edge-c5e022cb-r2-20261211)** для Windows x64.
+
+Сборка подготовлена на основе коммита `c5e022cbe221b4c54c9f65a7a61afdaa48f69676` и контрольной суммы исходного снимка SHA-256 `e3af00ea6e7a36db3602b3e6977b3eae01509190dafeee380763c58e043c5efb`. Изменения исходников опубликованы в приватном репозитории: [коммит c5e022cb](https://github.com/Bazovyy/SuperWorker/commit/c5e022cbe221b4c54c9f65a7a61afdaa48f69676).
+
+- Live Viewer NOTE: устранено затемнение правой кромки индикатора непрочитанных заметок. Родительская панель выравнивается по физическим пикселям, исходная ширина индикатора 4,5 DIP сохранена.
+- Проверки: ChatGPTLive.Tests 296/296; подпись манифеста проверена публичным ключом; встроенная проверка SuperWorker-Setup.exe --verify — PASS.
+- Подписанный архив: SHA-256 `7ae72b3e71c122c9a70ff7f234bc74e21ddca2e5806283200c534040850ce4dc`.
+- Установщик SuperWorker-Setup.exe: SHA-256 `fb07f7616eab13eb8239c61c86f5d499dcad8f905b72c163139a216ca69a1b05`.
+
+**[Скачать SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe)** · [SHA-256](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe.sha256).
+
+## Предыдущий релиз — 11 декабря 2026 года
+
 **[SuperWorker v0.3.1 — NOTE, DIL и оформление бейджей Live Viewer](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-note-dil-badges-ee310689-20261211)** для Windows x64.
 
 Сборка подготовлена на основе коммита ee31068961aaf506f3c5a0265332ad23709908a5 с отпечатком исходного дерева SHA-256 0d67815fb9cf4dc3992ae3a464cd8118a10e7798bb20fd763ef5a2cd5cb1f696. Итоговые изменения зафиксированы в приватном репозитории: [коммит a6f5cfb3](https://github.com/Bazovyy/SuperWorker/commit/a6f5cfb39282fae97179e6c6327db334d9a1b3ba).
@@ -16,7 +29,7 @@
 
 **[Скачать SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe)** · [SHA-256](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe.sha256).
 
-## Предыдущий релиз — 11 декабря 2026 года
+## Более ранний релиз — 11 декабря 2026 года
 
 **[SuperWorker v0.3.1 — NOTE, Telegram и восстановление сетевых маршрутов](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-live-note-telegram-79027e65-20261211)** для Windows x64.
 
