@@ -1,5 +1,22 @@
 # SuperWorker — установка на Windows x64
 
+## Последний релиз — 12 декабря 2026 года
+
+**[SuperWorker v0.3.1 — точные изображения в NOTE, списки и настройки ModelBrowser](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-browser-live-note-c5e022cb-r3-20261212)** — для Windows x64.
+
+Релиз собран из рабочей ветки `fix/browser-live-note-20261212`. Базовый исходный commit: `c5e022cbe221b4c54c9f65a7a61afdaa48f69676`; снимок исходных изменений SHA-256: `0f98d77f48cba0dcc83617d778ef9d9c7ac53d5b25cdcc5bc8621d540cf94e63`.
+
+- NOTE отображает тот же оригинал, что и ChatGPT: один результат поиска, `AsyncImage ref` и точный публичный HTTPS `Image URL` этого же результата. Повторный поиск и подмена изображения не нужны; если публичного URL нет, оригинал не подменяется другим.
+- Поддержан безопасный показ WebP; сохранены ограничения для HTTP, локальных и частных адресов и небезопасных перенаправлений.
+- Маркеры списков рассчитываются по реальной ширине символов; маркированные и нумерованные списки используют общий минимальный отступ, переносы выравниваются по тексту, двузначные номера расширяют колонку только при необходимости.
+- ModelBrowser получил `get_settings` и `set_settings` для звука, масштаба, контекстных меню, строки состояния, управления масштабом и клавиш браузера.
+- Исправлена регистрация команд и результатов `dc-model` в Live Viewer.
+- Проверки: Live Viewer 304/304 PASS (один известный базовый тест анимации исключён); ModelBrowser 227/227 PASS; TypeScript build и профильные тесты упаковки PASS.
+
+SHA-256 архива: `bb814f9673a655e0b0e8bd2b74089721761d6040eefd076117d22558b1d4b7f1`.
+SHA-256 `SuperWorker-Setup.exe`: `1beeae2c6eb2972e988e1cb7d1c976f201a8cd7d6b2fc1b41157817aa90720ff`.
+
+**[Скачать SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe)** · [SHA-256](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe.sha256).
 ## Текущий релиз — 11 декабря 2026 года
 
 **[SuperWorker v0.3.1 — исправление правой кромки индикатора NOTE](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-note-unread-edge-c5e022cb-r2-20261211)** для Windows x64.
