@@ -2,6 +2,22 @@
 
 ## Последний релиз — 12 декабря 2026 года
 
+**[SuperWorker v0.3.1 — исправление отступов списков NOTE и навигация каретки в админском окне](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-browser-live-note-c5e022cb-r4-20261212)** — для Windows x64.
+
+Сборка из `fix/browser-live-note-20261212`, исходный commit `2da6797cc81a78a58e2ff8aea1cb650ea42d0f9f`. Снимок исходного дерева SHA-256: `6766e228ec78250f7003caba4b3d6be6b965ebf3fcdd3b791990b40d31ea8b3d`.
+
+- NOTE: убран дополнительный левый отступ нативного WPF `List`. Маркер начинается у края документа, текстовый отступ измеряется один раз, переносы выравниваются по тексту пункта.
+- Админское поле переписки: `↑` на первой визуальной строке переносит каретку в начало записи, `↓` на последней — в конец. Обычная навигация по промежуточным строкам и сочетания клавиш с модификаторами сохранены.
+- Включает R3: передача в NOTE того же оригинала изображения, что отображён в ChatGPT; безопасный WebP; `get_settings` / `set_settings` ModelBrowser; захват команд и результатов `dc-model` в Live Viewer.
+- Проверки: Live Viewer 304/304 PASS (один известный базовый тест анимации исключён); RunHub 221/221 PASS; сборка полного пакета PASS; подпись манифеста PASS; встроенный `SuperWorker-Setup.exe --verify` PASS; проверка подготовленного релиза установщиком PASS.
+- Runtime: 12 772 файла.
+
+SHA-256 архива: `50ce57e2ca2515d67331582df1570c175b01aee3d9a719892e9b3c715f5a0a1c`.
+SHA-256 `SuperWorker-Setup.exe`: `9bf7a15965eb384ffa8cafa4bb3cf5b06bd7f8c3f2ed1ca600cd3866fc3290ba`.
+
+**[Скачать SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe)** · [SHA-256](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe.sha256).
+## Предыдущий релиз — 12 декабря 2026 года
+
 **[SuperWorker v0.3.1 — точные изображения в NOTE, списки и настройки ModelBrowser](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-browser-live-note-c5e022cb-r3-20261212)** — для Windows x64.
 
 Релиз собран из рабочей ветки `fix/browser-live-note-20261212`. Базовый исходный commit: `c5e022cbe221b4c54c9f65a7a61afdaa48f69676`; снимок исходных изменений SHA-256: `0f98d77f48cba0dcc83617d778ef9d9c7ac53d5b25cdcc5bc8621d540cf94e63`.
@@ -17,7 +33,7 @@ SHA-256 архива: `bb814f9673a655e0b0e8bd2b74089721761d6040eefd076117d22558b
 SHA-256 `SuperWorker-Setup.exe`: `1beeae2c6eb2972e988e1cb7d1c976f201a8cd7d6b2fc1b41157817aa90720ff`.
 
 **[Скачать SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe)** · [SHA-256](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe.sha256).
-## Текущий релиз — 11 декабря 2026 года
+## Предыдущий релиз — 11 декабря 2026 года
 
 **[SuperWorker v0.3.1 — исправление правой кромки индикатора NOTE](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-note-unread-edge-c5e022cb-r2-20261211)** для Windows x64.
 
