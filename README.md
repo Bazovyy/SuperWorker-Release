@@ -1,6 +1,29 @@
 # SuperWorker — установка на Windows x64
 
-## Последний релиз — 12 декабря 2026 года
+## Последний релиз — 14 декабря 2026 года
+
+**[SuperWorker v0.3.1 — бейджи NOTE в стиле ChatGPT и выравнивание списков](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-note-badges-lists-23c79bb9-r9-20261213)** — для Windows x64.
+
+Сборка из ветки `fix/browser-live-note-20261212`, исходный commit `23c79bb92d4a4936f1d3c038c4523138e9f5c16d`. Снимок исходного дерева SHA-256: `2bfe93ec1d5b5cb5ad86996d0622dddd4e9b8533df32cbcf8237c0d1c5bcc56a`.
+
+- NOTE: бейджи получили компактную капсульную геометрию в стиле ChatGPT; существующая семантическая цветовая палитра SuperWorker сохранена.
+- Бейджи используют естественные метрики строки и корректное вертикальное выравнивание в абзацах, заголовках, списках, цитатах и вложенном Markdown.
+- Списки: общий отступ маркеров, единая колонка текста, измерение ширины многозначных номеров и переносы по тексту пункта.
+- Проверки: MarkdownFlowRenderer 43/43 PASS; остальные тесты 311/311 PASS. Полный набор дважды дал 311/312 из-за нестабильного WPF-теста анимации `StreamStatusShimmerRuntimeTests.CompiledMainWindowSweepsTheExistingStatusGlyphForSuccessAndError`; его исходник не менялся.
+- Подпись манифеста ECDSA P-256 проверена; встроенная и независимая проверка `SuperWorker-Setup.exe --verify` вернули VERIFY_PASS.
+
+SHA-256 архива: `647945730102851b5af74d4dc0c13c10380d3f61ac432fafeea72808027ae759`.
+SHA-256 `SuperWorker-Setup.exe`: `01b12d1526f5ecb9647bdcb373b2f9b6c1a3158a553d1735e20f0b9cc3323334`.
+
+**[Скачать SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe)** · [SHA-256](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe.sha256).
+
+## Предыдущий релиз — 12 декабря 2026 года (R5)
+
+**[SuperWorker v0.3.1 — исправление загрузки изображений NOTE](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-browser-live-note-c5e022cb-r5-20261212)** — для Windows x64.
+
+Исправлена загрузка удалённых изображений в NOTE при работе через Mihomo fake-IP: DNS A/AAAA разрешается через DNS-over-HTTPS по существующему прокси ModelBrowser, адреса проверяются и фиксируются для TLS-соединения.
+
+## Более ранний релиз — 12 декабря 2026 года (R4)
 
 **[SuperWorker v0.3.1 — исправление отступов списков NOTE и навигация каретки в админском окне](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-browser-live-note-c5e022cb-r4-20261212)** — для Windows x64.
 
@@ -16,7 +39,7 @@ SHA-256 архива: `50ce57e2ca2515d67331582df1570c175b01aee3d9a719892e9b3c715
 SHA-256 `SuperWorker-Setup.exe`: `9bf7a15965eb384ffa8cafa4bb3cf5b06bd7f8c3f2ed1ca600cd3866fc3290ba`.
 
 **[Скачать SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe)** · [SHA-256](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe.sha256).
-## Предыдущий релиз — 12 декабря 2026 года
+## Более ранний релиз — 12 декабря 2026 года (R3)
 
 **[SuperWorker v0.3.1 — точные изображения в NOTE, списки и настройки ModelBrowser](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-browser-live-note-c5e022cb-r3-20261212)** — для Windows x64.
 
