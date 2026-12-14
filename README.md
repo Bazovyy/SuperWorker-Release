@@ -1,5 +1,33 @@
 # SuperWorker — установка на Windows x64
 
+## Последний релиз — R12: исправление передачи фокуса Admin
+
+- **Релиз:** [R12 на GitHub](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-live-admin-zorder-c05fe6cf-r12-20261214)
+- **Исходный коммит:** [c05fe6cf](https://github.com/Bazovyy/SuperWorker/commit/c05fe6cf9ecb1365e79af6bab80c07e29a4ab286), ветка fix/browser-live-note-20261212
+- **SHA-256 снимка исходников:** ca45d627730bb60bd1d6cdcb81668ccbf198b435a9099358d3545b333efdb81c
+- **SHA-256 архива:** 07c76185e9ddf4af18d37e3c3636578e4b7d21934c66ed76196c0457a5d6534b
+- **SHA-256 установщика:** b6dacde0c2a18be5b40cf4819eb09b589b2532ce3d3c0e47ba5210e27f7788b2
+
+### Изменения
+
+- Исправлено открытие Admin из меню Live: передача управления больше не ждёт DispatcherPriority.ApplicationIdle, из-за которого запрос мог приходить после истечения разрешённого Windows времени активации другого окна.
+- Live отдаёт управление Admin, временно снимая собственный Topmost; преждевременное событие активации не возвращает закрепление до завершения передачи.
+- Admin остаётся обычным окном без принудительного Topmost и лишнего Focus().
+- Упаковщик теперь принимает как чистые, так и изменённые снимки исходников, при этом сверяет SHA-256 и одинаковые метаданные основного приложения и Live Viewer.
+
+### Проверки
+
+- Live Viewer: 313/313 тестов без активации окон; offscreen WPF-проверки — 4/4.
+- RunHub: 220/220 тестов без активации окон.
+- Admin Window activation: 1/1 (проверено отдельно до ограничения на тесты с переключением фокуса во время игры).
+- Упаковка: проверены чистый и изменённый снимки, несовпадающие метаданные отклоняются; четыре дополнительных контракта упаковки прошли.
+- Проверка графа зависимостей: 494 достижимых импортных ребра в 164 модулях RunHub.
+- Подпись ECDSA P-256 создана; SuperWorker-Setup.exe --verify завершился VERIFY_PASS.
+
+**[Скачать SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe)** · [SHA-256](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe.sha256).
+
+---
+
 ## Последний релиз — R11: исправление активации окон Live и Admin
 
 - **Релиз:** [R11 на GitHub](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-live-admin-focus-1a3e15bf-r11-20261214)
