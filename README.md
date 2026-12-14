@@ -1,5 +1,46 @@
 # SuperWorker — установка на Windows x64
 
+## Последний релиз — R13: первое открытие Admin без перехвата фокуса
+
+- **Релиз:** [R13 на GitHub](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/
+runhub-v0.3.1-live-admin-noactivate-43042cbf-r13-20261214
+)
+- **Исходный коммит:** [43042cbf](https://github.com/Bazovyy/SuperWorker/commit/43042cbf39851dab10f320c4f77fb9e3ce1fc7eb), ветка fix/browser-live-note-20261212
+- **SHA-256 исходного снимка:** 29bb6d7807122788c9e36cac5267232ea87e1912037b5e611eeed9ee22b4f808
+- **SHA-256 runtime-архива:** 2562114ac718e8094e625c0bb5de54e764e32bb156ea6bf9142ec91f4663ae36
+- **SHA-256 SuperWorker-Setup.exe:** 6f4c6cb3246e47aef2b4dc15a17f1966f5a6595259ac163f8498aeda9c4131c8
+
+### Исправления
+
+- Первое открытие Admin через Live теперь поднимает его выше Live в обычном Z-order, не перехватывая фокус.
+- Для первого показа отключена автоматическая активация; поднятие окна выполняется через SetWindowPos с SWP_NOACTIVATE.
+- Повторное открытие и восстановление свёрнутого Admin используют тот же неактивирующий путь.
+- Открытие Admin через трей сохраняет прежнее поведение с активацией.
+- Topmost и принудительный Focus не используются.
+
+### Проверки
+
+- RunHub.Tests: **221/221 PASS**.
+- Проверки Admin/Live переведены на статический анализ исходников: тесты не создают окна и не переключают фокус.
+- Runtime-архив: 201 883 316 байт.
+- SuperWorker-Setup.exe: 363 896 323 байта.
+- Подпись ECDSA P-256; встроенная проверка установщика: VERIFY_PASS.
+
+**[Скачать SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/download/
+runhub-v0.3.1-live-admin-noactivate-43042cbf-r13-20261214
+/SuperWorker-Setup.exe)** · [SHA-256](https://github.com/Bazovyy/SuperWorker-Release/releases/download/
+runhub-v0.3.1-live-admin-noactivate-43042cbf-r13-20261214
+/SuperWorker-Setup.exe.sha256).
+
+**[Скачать runtime-архив](https://github.com/Bazovyy/SuperWorker-Release/releases/download/
+runhub-v0.3.1-live-admin-noactivate-43042cbf-r13-20261214
+/
+runhub-v0.3.1-live-admin-noactivate-43042cbf-r13-20261214
+-win-x64.zip)** · [Манифест](https://github.com/Bazovyy/SuperWorker-Release/releases/download/
+runhub-v0.3.1-live-admin-noactivate-43042cbf-r13-20261214
+/manifest.json) · [Подпись](https://github.com/Bazovyy/SuperWorker-Release/releases/download/
+runhub-v0.3.1-live-admin-noactivate-43042cbf-r13-20261214
+/manifest.sig).
 ## Последний релиз — R12: исправление передачи фокуса Admin
 
 - **Релиз:** [R12 на GitHub](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-live-admin-zorder-c05fe6cf-r12-20261214)
