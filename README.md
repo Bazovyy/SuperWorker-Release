@@ -2,6 +2,23 @@
 
 ## Последний релиз — 14 декабря 2026 года
 
+**[SuperWorker v0.3.1 — компактные вертикальные интервалы NOTE и бейджи ChatGPT](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-note-badges-lists-20c328d2-r10-20261214)** — для Windows x64.
+
+Сборка из ветки fix/browser-live-note-20261212, исходный commit 20c328d20f08d3b928dfd3436bda8559e5318926. Снимок исходного дерева SHA-256: d3bcc8ada4ce6fd04734643f8a26ce72379c92d55b2e4ae6ef622a288b7adf5e.
+
+- NOTE: все четыре сочетания обычного текста и бейджей выровнены по вертикали; зазор около 10 DIP, максимальное расхождение 0,33 DIP при 192 DPI.
+- Бейджи сохраняют фирменную палитру SuperWorker, форму и размеры; естественная высота строки предотвращает наложение продолжения текста на плашку.
+- Списки: сохранены единая колонка текста, правильный отступ маркеров и переносы по тексту пункта.
+- Проверки: полный ChatGPTLive.Tests 314/314 PASS; четырёхсторонний пиксельный WPF-тест 1/1 PASS.
+- Подпись манифеста ECDSA P-256 проверена; SuperWorker-Setup.exe --verify вернул SETUP_VERIFY=PASS.
+
+SHA-256 архива: a43f5a7ed26212463aeaf02600c75a2f854f1acc4dddf4ee19bacf425d75fff2.
+SHA-256 SuperWorker-Setup.exe: 976099d183926a682a53f99528c40994786ba144e0e68f95a852705670f38b40.
+
+**[Скачать SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe)** · [SHA-256](https://github.com/Bazovyy/SuperWorker-Release/releases/latest/download/SuperWorker-Setup.exe.sha256).
+
+## Предыдущий релиз — 13 декабря 2026 года (R9)
+
 **[SuperWorker v0.3.1 — бейджи NOTE в стиле ChatGPT и выравнивание списков](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-note-badges-lists-23c79bb9-r9-20261213)** — для Windows x64.
 
 Сборка из ветки `fix/browser-live-note-20261212`, исходный commit `23c79bb92d4a4936f1d3c038c4523138e9f5c16d`. Снимок исходного дерева SHA-256: `2bfe93ec1d5b5cb5ad86996d0622dddd4e9b8533df32cbcf8237c0d1c5bcc56a`.
