@@ -1,33 +1,38 @@
 # SuperWorker — установка на Windows x64
 
-## Последний релиз — SuperWorker R19
+## Последний релиз — SuperWorker R22
 
-[Открыть релиз R19](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-admin-live-inprocess-e616a7e3-r19-20261215)
+[Открыть релиз R22](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-admin-live-inprocess-1d9f9e98-r22-20261216)
 
-Включает три изменения:
-- **Mailbox:** входящие сообщения модели теперь идут перед результатом вызванной команды, поэтому важное поручение не теряется внизу длинного ответа.
-- **Live Viewer:** пустая подсказка у изображения больше не создаёт невидимое окно WPF размером 18×12 пикселей в левом верхнем углу.
-- **META:** поправлены высота, отступы и вертикальное выравнивание строки метаданных.
+В R22 доведена анимация NOTE после проверки на реальном длинном сообщении: текст раскрывается заметно медленнее, небольшими порциями, с естественными паузами на пунктуации. Также включены исправления Live Viewer и установщика.
+
+- **NOTE:** интервал анимации 45 мс, 1–3 текстовых элемента за шаг; паузы после знаков конца предложения увеличены.
+- **META:** горизонтальные линии приближены к строкам, вертикальные разделители отцентрованы между полями.
+- **NOTE-бейджи:** надписи центрируются по горизонтали и вертикали.
+- **Stop:** цвет текста совпадает с крестиком компактной кнопки.
+- **Установщик:** восстановлена поддержка `KeepRollbackArtifacts`; резервные копии загрузчика и UserBrowser сохраняются при активации.
 
 ### Файлы
 
-- [SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-admin-live-inprocess-e616a7e3-r19-20261215/SuperWorker-Setup.exe) — 363 695 619 байт.
-- [SHA-256 установщика](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-admin-live-inprocess-e616a7e3-r19-20261215/SuperWorker-Setup.exe.sha256)
-- [Runtime ZIP](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-admin-live-inprocess-e616a7e3-r19-20261215/runhub-v0.3.1-admin-live-inprocess-e616a7e3-r19-20261215-win-x64.zip) — 201 681 331 байт.
-- [SHA-256 Runtime ZIP](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-admin-live-inprocess-e616a7e3-r19-20261215/runhub-v0.3.1-admin-live-inprocess-e616a7e3-r19-20261215-win-x64.zip.sha256)
-- [manifest.json](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-admin-live-inprocess-e616a7e3-r19-20261215/manifest.json)
-- [manifest.sig](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-admin-live-inprocess-e616a7e3-r19-20261215/manifest.sig)
+- [SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-admin-live-inprocess-1d9f9e98-r22-20261216/SuperWorker-Setup.exe) — 363 703 811 байт.
+- [SHA-256 установщика](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-admin-live-inprocess-1d9f9e98-r22-20261216/SuperWorker-Setup.exe.sha256)
+- [Runtime ZIP](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-admin-live-inprocess-1d9f9e98-r22-20261216/runhub-v0.3.1-admin-live-inprocess-1d9f9e98-r22-20261216-win-x64.zip) — 201 687 670 байт.
+- [SHA-256 Runtime ZIP](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-admin-live-inprocess-1d9f9e98-r22-20261216/runhub-v0.3.1-admin-live-inprocess-1d9f9e98-r22-20261216-win-x64.zip.sha256)
+- [manifest.json](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-admin-live-inprocess-1d9f9e98-r22-20261216/manifest.json)
+- [manifest.sig](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-admin-live-inprocess-1d9f9e98-r22-20261216/manifest.sig)
 
 ### Проверка и происхождение
 
-- Исходный репозиторий: [Bazovyy/SuperWorker](https://github.com/Bazovyy/SuperWorker), коммит [e616a7e3](https://github.com/Bazovyy/SuperWorker/commit/e616a7e36f5aa1673057e4c6239990fddce4ccb1).
-- SHA-256 исходного снимка: 20aafe7de9cd8de0329a207b662e579547bdb21eed43849a1e1e3a6162c9fba1.
-- SHA-256 Runtime ZIP: a085bf054441123f4bbdd716183973e68b4ecf2b6044d1eb476fc3aa32a697ea.
-- SHA-256 Setup EXE: bf7e3f640da73c34e95488e42aca9bc3a43446f5f6b8f2dddf36a537d36f7c59.
+- Исходный репозиторий: [Bazovyy/SuperWorker](https://github.com/Bazovyy/SuperWorker), коммит [1d9f9e98](https://github.com/Bazovyy/SuperWorker/commit/1d9f9e983682a7740f4a66eff6a46353d2905aac).
+- SHA-256 исходного снимка: `3d28c59b8db46e7813d1e5a256f33357e49d05fb505e89a4158043db574ded35`.
+- SHA-256 Runtime ZIP: `0e03291f86806d6c1ab01bf2632661cb1a1da71903f0606ebb8ee1ad169e33ef`.
+- SHA-256 Setup EXE: `8ec9767b7f60f4ba371ff868ef595fa2af3fb5c8bc7c7ddbe7ae41bc57bc9d59`.
 - Подпись манифеста: ECDSA P-256 / SHA-256, ключ release-2026-10.
-- Live Viewer: 300/300 тестов; Mailbox: 3/3; TypeScript build и проверка установщика — PASS.
+- Live Viewer: **306/306 тестов** в Debug и Release; Release build — 0 предупреждений и 0 ошибок.
+- Проверка скорости NOTE: 2 000 символов, не более 100 видимых за первые 500 мс.
+- Установщик: подпись, staged package и активация R22 — PASS; R21 сохранена для отката.
 
-Полный набор из 450 Node-тестовых файлов не завершён: обнаружены отдельные требования к RUNNER_TEMP в Clean-PC тесте и несоответствие ожиданий теста Recovery сценарию публикации. Полный прогон не объявляется успешным.
+Полный набор Node-тестов в этом релизном проходе не запускался; полный прогон не объявляется успешным.
 
 
 ## Последний релиз — R13: первое открытие Admin без перехвата фокуса
