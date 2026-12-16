@@ -1,5 +1,43 @@
 # SuperWorker — установка на Windows x64
 
+## Кандидат SuperWorker R24 — единый JOURNAL и блик завершения NOTE
+
+[Предварительный выпуск R24 на GitHub](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-unified-journal-note-glint-076d1a02-r24-20261216)
+
+R24 опубликован как предварительный выпуск. Стабильный канал `releases/latest` остаётся на R22 до установки и проверки кандидата.
+
+### Файлы выпуска
+
+- [SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-unified-journal-note-glint-076d1a02-r24-20261216/SuperWorker-Setup.exe) — 363 838 979 байт.
+- [SHA-256 установщика](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-unified-journal-note-glint-076d1a02-r24-20261216/SuperWorker-Setup.exe.sha256)
+- [Runtime ZIP](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-unified-journal-note-glint-076d1a02-r24-20261216/runhub-v0.3.1-unified-journal-note-glint-076d1a02-r24-20261216-win-x64.zip) — 201 825 691 байт.
+- [SHA-256 Runtime ZIP](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-unified-journal-note-glint-076d1a02-r24-20261216/runhub-v0.3.1-unified-journal-note-glint-076d1a02-r24-20261216-win-x64.zip.sha256)
+- [manifest.json](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-unified-journal-note-glint-076d1a02-r24-20261216/manifest.json)
+- [manifest.sig](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-unified-journal-note-glint-076d1a02-r24-20261216/manifest.sig)
+
+### Изменения
+
+- Отдельная строка META убрана; JOURNAL занимает её место и объединяет события, время, статус и вывод.
+- Нижняя геометрия объединённой панели упрощена до одной линии.
+- Manrope используется в основном интерфейсе; Consolas сохранён для журнала и всех текстовых элементов больших экранов SUPERWORKER.
+- Завершение NOTE сопровождается широким холодным световым бликом, который проходит по тексту по единой горизонтальной траектории и не подсвечивает фон кодовых блоков.
+
+### Проверки
+
+- Live Viewer: 327/327 тестов в Debug и 327/327 в Release.
+- Целевые тесты блика NOTE: 5/5.
+- Setup: `SuperWorker-Setup.exe --verify` — `VERIFY_PASS`.
+- Runtime dependency probe: 495 импортных связей в 164 модулях.
+- Подпись манифеста: ECDSA P-256 / SHA-256, проверена ключом `release-2026-10`.
+- Предпросмотр 1920×1080 не меняет фокус и не сворачивает другие окна.
+
+### Исходники
+
+- [Bazovyy/SuperWorker](https://github.com/Bazovyy/SuperWorker), коммит [076d1a02](https://github.com/Bazovyy/SuperWorker/commit/076d1a0273c371e6997cfff81048bfb828339ac3).
+- SHA-256 исходного снимка: `ebec2bf64fedc204710faac8e76ea135e252441c67440e6823d91689bee87902`.
+- SHA-256 Runtime ZIP: `9b456494ed12263bc69371fdb74c26a441a63b90a9c4faaec1dd1a14d397b96d`.
+- SHA-256 Setup EXE: `68f7da5c11c0d87bdcbdd9da44415d6ef4ee3eb9e88c6dededf3b01091223107`.
+
 ## Последний релиз — SuperWorker R22
 
 [Открыть релиз R22](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-admin-live-inprocess-1d9f9e98-r22-20261216)
