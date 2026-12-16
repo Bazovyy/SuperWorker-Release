@@ -1,5 +1,44 @@
 # SuperWorker — установка на Windows x64
 
+## Кандидат SuperWorker R25 — компактные экраны и восстановленные визуальные контракты
+
+[Предварительный выпуск R25 на GitHub](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-compact-run-screens-7ec5f1b9-r25-20261216)
+
+R25 — предварительный кандидат. Стабильный выпуск по адресу `releases/latest` остаётся на R22 до отдельной проверки и установки кандидата.
+
+### Файлы выпуска
+
+- [SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-compact-run-screens-7ec5f1b9-r25-20261216/SuperWorker-Setup.exe) — 363 838 979 байт.
+- [SHA-256 установщика](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-compact-run-screens-7ec5f1b9-r25-20261216/SuperWorker-Setup.exe.sha256)
+- [Runtime ZIP](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-compact-run-screens-7ec5f1b9-r25-20261216/runhub-v0.3.1-compact-run-screens-7ec5f1b9-r25-20261216-win-x64.zip) — 201 826 120 байт.
+- [SHA-256 Runtime ZIP](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-compact-run-screens-7ec5f1b9-r25-20261216/runhub-v0.3.1-compact-run-screens-7ec5f1b9-r25-20261216-win-x64.zip.sha256)
+- [manifest.json](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-compact-run-screens-7ec5f1b9-r25-20261216/manifest.json)
+- [manifest.sig](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-compact-run-screens-7ec5f1b9-r25-20261216/manifest.sig)
+- [install-runhub.ps1](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-compact-run-screens-7ec5f1b9-r25-20261216/install-runhub.ps1)
+
+### Изменения
+
+- JOURNAL снова без прямоугольного контейнера; исходная геометрия META и расположение метаданных сохранены.
+- Восстановлен исторический рисунок SUPERWORKER и исходный Consolas в экранах состояний.
+- Блик NOTE движется по единой абсолютной траектории после завершения появления текста, а не анимирует случайные слова по отдельности.
+- Экраны READY/STARTING/CLOSED стали компактнее: надпись больше не растягивается почти от края до края, центрирование и исходный рисунок сохранены.
+
+### Проверки
+
+- Live Viewer: 328/328 тестов в Debug и 328/328 в Release.
+- NOTE completion sweep: 5/5; реальный WPF-превью трёх экранов состояний.
+- Setup: `SuperWorker-Setup.exe --verify` — `SETUP_VERIFY=PASS`.
+- Runtime dependency probe: 495 проверенных связей импорта в 164 модулях.
+- Подпись манифеста: ECDSA P-256 / SHA-256, ключ `release-2026-10`; проверка подписи пройдена.
+
+### Исходники и контрольные суммы
+
+- [Bazovyy/SuperWorker](https://github.com/Bazovyy/SuperWorker), коммит [7ec5f1b9](https://github.com/Bazovyy/SuperWorker/commit/7ec5f1b94677607a1bb5dd5f2d94e4ebd658099a).
+- SHA-256 снимка исходников: `d20bae9201247a397ed9ce12d7499a77ca89f90bb9255f95eb15e85aff2e17fc`.
+- SHA-256 Runtime ZIP: `3f794d73aa27d08322274df672a14a0864eaf424a41b59f6d0b375b9c4742386`.
+- SHA-256 Setup EXE: `32ceedcf4f82fd4c61c6298e71ff8514a4e75757ae934ebcf295025f69a5e428`.
+
+---
 ## Кандидат SuperWorker R24 — единый JOURNAL и блик завершения NOTE
 
 [Предварительный выпуск R24 на GitHub](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-unified-journal-note-glint-076d1a02-r24-20261216)
