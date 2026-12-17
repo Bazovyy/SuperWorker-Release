@@ -1,3 +1,44 @@
+## Кандидат SuperWorker R26 — псевдографический логотип и обновлённый JOURNAL
+
+[Предварительный выпуск R26 на GitHub](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-ascii-logo-journal-08667b90-r26-20261217)
+
+R26 — предварительный кандидат. Стабильный выпуск по адресу `releases/latest` остаётся на R22 до отдельной проверки и установки кандидата.
+
+### Файлы выпуска
+
+- [SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-ascii-logo-journal-08667b90-r26-20261217/SuperWorker-Setup.exe) — 363 859 459 байт.
+- [SHA-256 установщика](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-ascii-logo-journal-08667b90-r26-20261217/SuperWorker-Setup.exe.sha256)
+- [Runtime ZIP](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-ascii-logo-journal-08667b90-r26-20261217/runhub-v0.3.1-ascii-logo-journal-08667b90-r26-20261217-win-x64.zip) — 201 843 866 байт.
+- [SHA-256 Runtime ZIP](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-ascii-logo-journal-08667b90-r26-20261217/runhub-v0.3.1-ascii-logo-journal-08667b90-r26-20261217-win-x64.zip.sha256)
+- [manifest.json](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-ascii-logo-journal-08667b90-r26-20261217/manifest.json)
+- [manifest.sig](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-ascii-logo-journal-08667b90-r26-20261217/manifest.sig)
+- [install-runhub.ps1](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.1-ascii-logo-journal-08667b90-r26-20261217/install-runhub.ps1)
+
+### Изменения
+
+- На экранах состояний вместо растянутой надписи SUPERWORKER используется псевдографический знак из ANSI-графики с прозрачным фоном и анимированным бирюзово-синим переливом.
+- JOURNAL остаётся без визуального контейнера; оформление записей сохранено, время, название операции и статус сбалансированы в одной строке.
+- OK и ERR приведены к одинаковому размеру и начертанию; LIVE выровнен по вертикали с заголовком.
+- Длинные названия вызовов инструментов заменены короткими смысловыми подписями; полное имя остаётся доступно в подсказке.
+- Завершающий блик NOTE стал единым горизонтальным проходом по тексту и учитывает прокрутку.
+
+### Проверки
+
+- Live Viewer Release: 331/331 тест пройдено.
+- Runtime package: 13 318 файлов, 519 047 762 байта.
+- Проверка зависимостей: 495 связей импорта в 164 модулях.
+- Подпись манифеста: ECDSA P-256 / SHA-256, ключ `release-2026-10`.
+- Встроенная проверка `SuperWorker-Setup.exe --verify`: `VERIFY_PASS`.
+- SHA-256 Runtime ZIP: `e055ee3242a72992aa6ea231d3fc0dc65064882776c7de10cb9de2680e81f691`.
+- SHA-256 Setup EXE: `aa42adb40545d6a8199dc389cd77019b7a102c88a2b1bb57cb492174c4e8668c`.
+
+### Исходники
+
+- [Bazovyy/SuperWorker](https://github.com/Bazovyy/SuperWorker), коммит [08667b90](https://github.com/Bazovyy/SuperWorker/commit/08667b90db8d6f61e5159e05a8defce1f4960350).
+- SHA-256 снимка исходников: `1c258dea8a1ffc77cec4381a95821bb65f16a673bc09b451eadc14450b064561`.
+
+---
+
 # SuperWorker — установка на Windows x64
 
 ## Кандидат SuperWorker R25 — компактные экраны и восстановленные визуальные контракты
