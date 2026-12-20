@@ -1,3 +1,43 @@
+# SuperWorker R35 — Desktop Commander 0.3.7
+
+Итоговый выпуск SuperWorker с переходом на Desktop Commander 0.3.7 и накопленными исправлениями интерфейса, восстановления, сетевых маршрутов и установки.
+
+Что изменилось:
+- Интегрированы изменения Desktop Commander 0.3.7 при сохранении RunHub, Mailbox, хелперов, NOTE/JOURNAL, браузеров, управления Windows, Telegram и локальных согласований.
+- Убрана неиспользуемая логика обработки команд без изменения защиты удалений, `git clean` и проверок конечных объектов.
+- Сохранены поправки выравнивания JOURNAL, анимаций NOTE и экранов логотипа.
+- Исправлена поставка обязательного `https-proxy-agent` и восстановление обоих указателей версий при неуспешной активации.
+
+Проверено до публикации: TypeScript сборка; **342/342** теста Live Viewer; **15/15** целевых тестов процессов, безопасности и транспорта; **554** зависимости между **180** runtime-модулями; изолированная `PrepareOnly`; автономный `SuperWorker-Setup.exe --verify`; SHA-256 архива и независимая проверка подписи ECDSA P-256/SHA-256.
+
+Исходники: [Bazovyy/SuperWorker — da040e93](https://github.com/Bazovyy/SuperWorker/commit/da040e9383acd9ff3ff731a9aef5f5eef0072bdc).
+
+**Контрольные суммы:**
+- Runtime ZIP: `fdd9faa5902b79a3951ab333ecea4a3249bbb8657e870604aa3403e809737cea`
+- Standalone Setup EXE: `b27d373c2fd3ab38b30963b576ddff5c7dc17c390664cdb7e60603e92d140ae5`
+
+Программа подготовлена для Windows x64. Активация R35 на основном компьютере выполняется интерактивным установщиком после резервирования предыдущей версии; установленная R34 на момент упаковки продолжала работать. Рабочий установщик поддерживает откат на R34.
+
+Состав релиза: `SuperWorker-Setup.exe`, `SuperWorker-Setup.exe.sha256`, подписанный Runtime ZIP, `manifest.json`, `manifest.sig`, `install-runhub.ps1` и файлы проверки.
+
+
+## Скачать R35
+
+- [SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-combined-r35-20261220/SuperWorker-Setup.exe)
+
+- [Контрольная сумма Setup](
+https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-combined-r35-20261220
+/SuperWorker-Setup.exe.sha256)
+- [Runtime ZIP](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-combined-r35-20261220/runhub-v0.3.7-combined-r35-20261220-win-x64.zip)
+- [Контрольная сумма Runtime ZIP](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-combined-r35-20261220/runhub-v0.3.7-combined-r35-20261220-win-x64.zip.sha256)
+- [Подписанный manifest.json](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-combined-r35-20261220/manifest.json)
+- [Подпись manifest.sig](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-combined-r35-20261220/manifest.sig)
+- [Скрипт установки install-runhub.ps1](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-combined-r35-20261220/install-runhub.ps1)
+
+Проверенные публичные файлы доступны также на странице [последнего релиза](https://github.com/Bazovyy/SuperWorker-Release/releases/latest).
+
+---
+
 ## Кандидат SuperWorker R26 — псевдографический логотип и обновлённый JOURNAL
 
 [Предварительный выпуск R26 на GitHub](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-ascii-logo-journal-08667b90-r26-20261217)
