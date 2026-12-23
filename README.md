@@ -1,4 +1,33 @@
-# SuperWorker R35 — Desktop Commander 0.3.7
+# SuperWorker R62 — AppAdapter без переустановки SuperWorker
+
+[Открыть публичный выпуск R62](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.7-generic-appadapter-r62-20261224)
+
+R62 добавляет общий комплект AppAdapter: адаптер можно создать, собрать, проверить, установить, обновить и откатить отдельно от SuperWorker. Для каждого нового адаптера не требуется пересобирать, подписывать или переустанавливать SuperWorker.
+
+В Runtime входят только универсальные инструменты и шаблоны проекта. Пользовательские исходники и бинарные файлы адаптеров в публичный выпуск не включаются. Сборка адаптера автоматически находит контрактную сборку текущей установленной версии SuperWorker.
+
+Также исправлена проверка команд в фактически выбранной оболочке, восстановлены стандартные настройки блокировки команд для новой конфигурации и синхронизирован корневой MCPB-манифест.
+
+### Файлы выпуска
+
+- [SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-generic-appadapter-r62-20261224/SuperWorker-Setup.exe) — 368 025 091 байт.
+- [SHA-256 установщика](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-generic-appadapter-r62-20261224/SuperWorker-Setup.exe.sha256)
+- [Runtime ZIP](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-generic-appadapter-r62-20261224/runhub-v0.3.7-generic-appadapter-r62-20261224-win-x64.zip) — 206 009 581 байт.
+- [SHA-256 Runtime ZIP](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-generic-appadapter-r62-20261224/runhub-v0.3.7-generic-appadapter-r62-20261224-win-x64.zip.sha256)
+- [Подписанный manifest.json](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-generic-appadapter-r62-20261224/manifest.json)
+- [Подпись manifest.sig](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-generic-appadapter-r62-20261224/manifest.sig)
+- [install-runhub.ps1](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-generic-appadapter-r62-20261224/install-runhub.ps1)
+- [run-hub-install-core.ps1](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-generic-appadapter-r62-20261224/run-hub-install-core.ps1)
+- [uninstall-superworker.ps1](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-generic-appadapter-r62-20261224/uninstall-superworker.ps1)
+
+Исходный коммит: [11f73213](https://github.com/Bazovyy/SuperWorker/commit/11f73213873af8ed73b70fc8a65377dbfe2a158d).
+
+Проверки перед публикацией: сборка Runtime; 557 связей импортов в 180 runtime-модулях; 464 проверки команд; 55 утверждений транзакций AppAdapter; сквозной цикл создания, сборки и проверки адаптера; проверка ZIP, манифеста, подписи и встроенного установщика.
+
+Установка последнего выпуска: [install.ps1](https://raw.githubusercontent.com/Bazovyy/SuperWorker-Release/main/install.ps1).
+
+---
+## Архив: SuperWorker R35 — Desktop Commander 0.3.7
 
 Итоговый выпуск SuperWorker с переходом на Desktop Commander 0.3.7 и накопленными исправлениями интерфейса, восстановления, сетевых маршрутов и установки.
 
@@ -21,7 +50,7 @@
 Состав релиза: `SuperWorker-Setup.exe`, `SuperWorker-Setup.exe.sha256`, подписанный Runtime ZIP, `manifest.json`, `manifest.sig`, `install-runhub.ps1` и файлы проверки.
 
 
-## Скачать R35
+### Скачать R35
 
 - [SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-combined-r35-20261220/SuperWorker-Setup.exe)
 
@@ -38,11 +67,11 @@ https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-c
 
 ---
 
-## Кандидат SuperWorker R26 — псевдографический логотип и обновлённый JOURNAL
+## Архив: кандидат SuperWorker R26 — псевдографический логотип и обновлённый JOURNAL
 
 [Предварительный выпуск R26 на GitHub](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-ascii-logo-journal-08667b90-r26-20261217)
 
-R26 — предварительный кандидат. Стабильный выпуск по адресу `releases/latest` остаётся на R22 до отдельной проверки и установки кандидата.
+Историческая запись: на момент публикации R26 ещё не был назначен последним стабильным выпуском; после проверки и установки вышли последующие релизы.
 
 ### Файлы выпуска
 
@@ -85,7 +114,7 @@ R26 — предварительный кандидат. Стабильный в
 
 [Предварительный выпуск R25 на GitHub](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.1-compact-run-screens-7ec5f1b9-r25-20261216)
 
-R25 — предварительный кандидат. Стабильный выпуск по адресу `releases/latest` остаётся на R22 до отдельной проверки и установки кандидата.
+Историческая запись: на момент публикации этого кандидата последним стабильным выпуском оставался R22; позднее вышли последующие релизы.
 
 ### Файлы выпуска
 
