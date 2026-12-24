@@ -1,4 +1,42 @@
-# SuperWorker R62 — AppAdapter без переустановки SuperWorker
+# SuperWorker R63 — упрощённое доверие AppAdapter
+
+[Открыть публичный выпуск R63](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.7-appadapter-trust-y-r63-20261224)
+
+R63 убирает ввод длинной фразы `TRUST <adapter-id>` при первой установке AppAdapter. После проверки пакета и его хешей установщик просит одно короткое подтверждение `Y` в локальном окне. Для обновления ранее доверенного адаптера повторное подтверждение не требуется только при полном совпадении версии и всех сохранённых хешей; при расхождении обновление отклоняется. Подсказки `get_config` и диагностический preflight синхронизированы с той же процедурой.
+
+Принцип организации адаптеров: **один адаптер — одна конкретная программа**. Адаптеры разных программ независимы; модель комбинирует их по задаче. Пользовательские исходники и бинарные файлы адаптеров в публичный выпуск не включаются. Для создания и обновления адаптера не требуется пересобирать SuperWorker.
+
+### Файлы выпуска
+
+- [SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-appadapter-trust-y-r63-20261224/SuperWorker-Setup.exe) — 368 025 091 байт.
+- [SHA-256 установщика](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-appadapter-trust-y-r63-20261224/SuperWorker-Setup.exe.sha256)
+- [Runtime ZIP](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-appadapter-trust-y-r63-20261224/runhub-v0.3.7-appadapter-trust-y-r63-20261224-win-x64.zip) — 206 010 115 байт.
+- [SHA-256 Runtime ZIP](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-appadapter-trust-y-r63-20261224/runhub-v0.3.7-appadapter-trust-y-r63-20261224-win-x64.zip.sha256)
+- [Подписанный manifest.json](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-appadapter-trust-y-r63-20261224/manifest.json)
+- [Подпись manifest.sig](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-appadapter-trust-y-r63-20261224/manifest.sig)
+- [install-runhub.ps1](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-appadapter-trust-y-r63-20261224/install-runhub.ps1)
+- [run-hub-install-core.ps1](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-appadapter-trust-y-r63-20261224/run-hub-install-core.ps1)
+- [uninstall-superworker.ps1](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-appadapter-trust-y-r63-20261224/uninstall-superworker.ps1)
+
+Исходный коммит: [8a531b66](https://github.com/Bazovyy/SuperWorker/commit/8a531b66cd5df81531993cd9cb4e534eb77dbcc7).
+
+### Проверки перед публикацией
+
+- TypeScript: сборка 943 файлов.
+- Runtime dependency probe: 557 связей импорта в 180 модулях.
+- AppAdapter transaction tests: 62/62 утверждения.
+- `test-execution-security-boundary.js`: PASS.
+- `test-app-adapter-runtime-package.js`: PASS.
+- `SuperWorker-Setup.exe --verify`: PASS.
+- Подпись манифеста ECDSA P-256 / SHA-256 и контрольные суммы Runtime ZIP и Setup EXE проверены независимо.
+
+Известное ограничение тестов: `test-run-hub-approval-purpose.js` пока завершается до проверок из-за существующей циклической инициализации `StartProcessArgsSchema` в соседнем модуле; импортная цепочка в этом выпуске не менялась.
+
+Установка последнего выпуска: [install.ps1](https://raw.githubusercontent.com/Bazovyy/SuperWorker-Release/main/install.ps1).
+
+---
+
+## Архив: SuperWorker R62 — AppAdapter без переустановки SuperWorker
 
 [Открыть публичный выпуск R62](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.7-generic-appadapter-r62-20261224)
 
