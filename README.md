@@ -1,3 +1,37 @@
+# SuperWorker R69 — Live Viewer и чтение нескольких файлов
+
+[Открыть последний релиз R69](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.7-read-multiple-files-caption-controls-r69-20270101)
+
+R69 устраняет две проблемы:
+
+- **Live Viewer:** убраны дублирующие системные кнопки Windows в заголовке окна. Собственные кнопки управления сохранены; окно по-прежнему можно перемещать и изменять по размеру.
+- **read_multiple_files:** усечение отдельного файла по лимиту строк или байтов теперь отражается в общем уведомлении. Оно объясняет, как продолжить чтение через `read_file` с `offset/length` или `byteOffset`. Полностью прочитанные небольшие файлы не получают ложного предупреждения.
+
+### Файлы релиза
+
+- [SuperWorker-Setup.exe](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-read-multiple-files-caption-controls-r69-20270101/SuperWorker-Setup.exe) — 368 029 187 байт.
+- [SHA-256 Setup](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-read-multiple-files-caption-controls-r69-20270101/SuperWorker-Setup.exe.sha256)
+- [Runtime ZIP](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-read-multiple-files-caption-controls-r69-20270101/runhub-v0.3.7-read-multiple-files-caption-controls-r69-20270101-win-x64.zip) — 206 014 113 байт.
+- [SHA-256 Runtime ZIP](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-read-multiple-files-caption-controls-r69-20270101/runhub-v0.3.7-read-multiple-files-caption-controls-r69-20270101-win-x64.zip.sha256)
+- [manifest.json](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-read-multiple-files-caption-controls-r69-20270101/manifest.json), [manifest.sig](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-read-multiple-files-caption-controls-r69-20270101/manifest.sig).
+- [install-runhub.ps1](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-read-multiple-files-caption-controls-r69-20270101/install-runhub.ps1), [run-hub-install-core.ps1](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-read-multiple-files-caption-controls-r69-20270101/run-hub-install-core.ps1), [uninstall-superworker.ps1](https://github.com/Bazovyy/SuperWorker-Release/releases/download/runhub-v0.3.7-read-multiple-files-caption-controls-r69-20270101/uninstall-superworker.ps1).
+
+### Проверки
+
+- TypeScript build — PASS; профильные Node-тесты — 3/3 PASS.
+- ChatGPTLive.Tests Debug — 345/345 PASS; Release — 344/344 PASS.
+- Focused caption runtime — 1/1 PASS.
+- Встроенный установщик `SuperWorker-Setup.exe --verify` — PASS.
+- Подпись манифеста ECDSA P-256 и SHA-256 runtime ZIP проверены.
+
+Runtime ZIP SHA-256: `d973d2136029cb49154b8dd18ca1de40748cb6ab207a82c3d67ad8f4d3b0beae`.
+
+SuperWorker-Setup.exe SHA-256: `9386560e7548b729c10910149ea0aea7c249e68b24ead2f51208412aeb951885`.
+
+Пакетный манифест сохраняет sourceCommit `4eb8bdf39c99a47c1ae6d61c7073201feabe8f9e` и sourceSnapshotSha256 `0ba560a3fd3bffb58d14314359adaedb114e091d852e0bd8c4144e1b80943e74`. Соответствующий опубликованный HEAD `Bazovyy/SuperWorker:main`: `db2cced8db3822c8151f8bb388f640d00747adc0`.
+
+---
+
 # SuperWorker R64 — короткое завершение установки AppAdapter
 
 [Открыть последний релиз R64](https://github.com/Bazovyy/SuperWorker-Release/releases/tag/runhub-v0.3.7-appadapter-complete-y-r64-20261224)
